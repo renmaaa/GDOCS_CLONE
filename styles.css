@@ -1,0 +1,114 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4; /* Light background for contrast */
+    color: #333; /* Dark text for readability */
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px; /* Limit the width for better readability */
+    margin: auto; /* Center the container */
+    padding: 20px; /* Add padding for spacing */
+}
+
+/* Navbar Styles */
+.navbar {
+    background-color: #008080; /* Teal background */
+    padding: 15px; /* Padding for spacing */
+}
+
+.navbar-brand {
+    color: #fff; /* White text for contrast */
+    font-size: 24px; /* Larger font size */
+}
+
+.navbar a {
+    color: #fff; /* White text for links */
+    text-decoration: none; /* Remove underline */
+    margin: 0 15px; /* Spacing between links */
+}
+
+.navbar a:hover {
+    text-decoration: underline; /* Underline on hover */
+}
+/* Button Styles */
+.btn {
+    background-color: #007bff; /* Bootstrap primary color */
+    color: #fff; /* White text */
+    border: none; /* Remove border */
+    padding: 10px 20px; /* Padding for button */
+    border-radius: 5px; /* Rounded corners */
+    transition: background-color 0.3s; /* Smooth transition */
+}
+
+.btn:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+}
+
+/* Table Styles */
+.table {
+    width: 100%; /* Full width */
+    border-collapse: collapse; /* Remove space between cells */
+    margin-top: 20px; /* Space above the table */
+}
+
+.table th, .table td {
+    padding: 15px; /* Padding for cells */
+    text-align: left; /* Align text to the left */
+    border-bottom: 1px solid #ddd; /* Bottom border for rows */
+}
+
+.table th {
+    background-color: #007bff; /* Header background */
+    color: #fff; /* Header text color */
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 15px; /* Space between form groups */
+}
+
+.form-control {
+    width: 100%; /* Full width */
+    padding: 10px; /* Padding for input */
+    border: 1px solid #ccc; /* Light border */
+    border-radius: 5px; /* Rounded corners */
+}
+
+.form-control:focus {
+    border-color: #007bff; /* Change border color on focus */
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Shadow effect */
+}
+/* Card Styles */
+.card {
+    background-color: #fff; /* White background for cards */
+    border: 1px solid #ddd; /* Light border */
+    border-radius: 5px; /* Rounded corners */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    margin: 20px 0; /* Space above and below cards */
+}
+
+.card-body {
+    padding: 20px; /* Padding inside the card */
+}
+
+/* Alert Styles */
+.alert {
+    margin-top: 20px; /* Space above alerts */
+    border-radius: 5px; /* Rounded corners */
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .navbar {
+        text-align: center; /* Center navbar items on small screens */
+    }
+
+    .container {
+        padding: 10px; /* Reduce padding on small screens */
+    }
+    .btn {
+        width: 100%; /* Full width buttons on small screens */
+    }
+}
